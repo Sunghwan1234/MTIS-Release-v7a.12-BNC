@@ -11,5 +11,9 @@ Song "Nautilus" by Creo
 https://www.youtube.com/watch?v=6xEKE8jXyBs
 https://creo.bandcamp.com/track/nautilus
 
+All artwork of these songs are inspired by their respective owners.
+
 No ownership of these works is claimed.
 Songs may be removed by request.
+
+This game is inspired by https://magictiles.org/
