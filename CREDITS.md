@@ -17,4 +17,4 @@ All artwork of these songs are inspired by their respective owners.
 No ownership of these works is claimed.
 Songs may be removed by request.
 
-This game is inspired by https://magictiles.org/
+This game was inspired by https://magictiles.org/
